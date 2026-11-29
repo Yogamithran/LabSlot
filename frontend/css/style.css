@@ -1,4 +1,57 @@
 /* Shared LabSlot visual system. Bootstrap utilities remain available for layout. */
+
+/* PR #2: Responsive Student Dashboard */
+
+@media screen and (max-width: 1024px) {
+    .dashboard-container {
+        padding: 20px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .dashboard-container {
+        padding: 14px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .dashboard-content {
+        width: 100%;
+        overflow-x: auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .dashboard-container {
+        padding: 10px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 22px;
+    }
+
+    .dashboard-card {
+        padding: 14px;
+    }
+
+    .dashboard-content table {
+        min-width: 550px;
+    }
+}
+
 :root {
   --labslot-primary: #3867ed;
   --labslot-primary-dark: #244bc2;
